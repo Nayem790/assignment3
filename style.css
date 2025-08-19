@@ -1,0 +1,68 @@
+body {
+  font-family: "Georgia", serif;
+  background-color: #e7d6ca;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: #ffffff;
+  max-width: 650px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 1px solid #e0c9b7;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #7b3e19;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #8b5e3c;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 1.8rem;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.details {
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #8b5e3c;
+  margin: 20px 0 10px;
+  text-decoration: underline;
+}
+
+ol, ul {
+  text-align: left;
+  margin: 0 auto 20px;
+  display: inline-block;
+}
+
+li {
+  margin: 5px 0;
+}
+
+.footer {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #333;
+}
